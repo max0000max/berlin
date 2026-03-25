@@ -691,9 +691,13 @@
         perView: 2,
         bound: false,
         gap: 30,
+        swipeThreshold: false,
+        dragThreshold: false,
         breakpoints: {
           450: {
             perView: 1,
+            swipeThreshold: 80,
+            dragThreshold: 120,
           },
         },
       }).mount();
